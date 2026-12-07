@@ -1,0 +1,3006 @@
+{
+ "name": "sample-baseline",
+ "levels": [
+  {
+   "id": "06b822a8",
+   "letters": [
+    "g",
+    "n",
+    "a",
+    "o",
+    "w"
+   ],
+   "words": [
+    {
+     "word": "wagon",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "own",
+     "row": 1,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "now",
+     "row": 1,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "gown",
+     "row": 0,
+     "col": 4,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "wong",
+    "gnaw",
+    "ago",
+    "won",
+    "wan",
+    "goa",
+    "gon",
+    "naw",
+    "nag",
+    "gan",
+    "wag",
+    "ona",
+    "nog",
+    "noa"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 3.75,
+     "rarity": 1.107,
+     "rarest": 2.25,
+     "decoys": 9,
+     "crossing_ratio": 0.4
+    },
+    "score": 20.1,
+    "band": "easy"
+   },
+   "created_at": "2026-12-06T18:48:41",
+   "attempts": 1,
+   "target": 20.0
+  },
+  {
+   "id": "943bb06e",
+   "letters": [
+    "s",
+    "p",
+    "m",
+    "u",
+    "j"
+   ],
+   "words": [
+    {
+     "word": "jumps",
+     "row": 0,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "jump",
+     "row": 0,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "ups",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "sum",
+     "row": 0,
+     "col": 5,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "sump",
+    "sup",
+    "mus",
+    "pus",
+    "ump"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 3.75,
+     "rarity": 1.675,
+     "rarest": 2.14,
+     "decoys": 3,
+     "crossing_ratio": 0.25
+    },
+    "score": 23.6,
+    "band": "easy"
+   },
+   "created_at": "2026-12-06T18:48:42",
+   "attempts": 1,
+   "target": 21.9
+  },
+  {
+   "id": "564ccc8d",
+   "letters": [
+    "n",
+    "w",
+    "g",
+    "i",
+    "s"
+   ],
+   "words": [
+    {
+     "word": "swing",
+     "row": 3,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "wing",
+     "row": 0,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "wins",
+     "row": 0,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "sign",
+     "row": 1,
+     "col": 0,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "wings",
+    "sing",
+    "wigs",
+    "ings",
+    "swig",
+    "win",
+    "sin",
+    "ing",
+    "ins",
+    "gin",
+    "wig",
+    "sig",
+    "wis",
+    "nis"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 4.25,
+     "rarity": 1.317,
+     "rarest": 1.66,
+     "decoys": 11,
+     "crossing_ratio": 0.214
+    },
+    "score": 24.7,
+    "band": "easy"
+   },
+   "created_at": "2026-12-06T18:48:43",
+   "attempts": 1,
+   "target": 23.8
+  },
+  {
+   "id": "2a8c207b",
+   "letters": [
+    "r",
+    "e",
+    "a",
+    "m",
+    "d"
+   ],
+   "words": [
+    {
+     "word": "dream",
+     "row": 1,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "armed",
+     "row": 0,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "dare",
+     "row": 4,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "made",
+     "row": 1,
+     "col": 4,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "read",
+    "dear",
+    "dame",
+    "mare",
+    "mead",
+    "amer",
+    "dram",
+    "are",
+    "red",
+    "mad",
+    "arm",
+    "era",
+    "ear",
+    "mar",
+    "ram",
+    "dam",
+    "der",
+    "med",
+    "mae",
+    "rad",
+    "dar",
+    "rea",
+    "mer",
+    "dae",
+    "ade",
+    "ame",
+    "aer",
+    "aed"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 4.5,
+     "rarity": 1.067,
+     "rarest": 1.69,
+     "decoys": 19,
+     "crossing_ratio": 0.286
+    },
+    "score": 26.5,
+    "band": "easy"
+   },
+   "created_at": "2026-12-06T18:48:41",
+   "attempts": 1,
+   "target": 25.7
+  },
+  {
+   "id": "d0c1696f",
+   "letters": [
+    "i",
+    "a",
+    "r",
+    "f",
+    "y"
+   ],
+   "words": [
+    {
+     "word": "fairy",
+     "row": 1,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "far",
+     "row": 1,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "airy",
+     "row": 0,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "ray",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "fair",
+    "fray",
+    "air",
+    "fry",
+    "fir",
+    "fay",
+    "fra",
+    "ria",
+    "ary",
+    "yar"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 3.75,
+     "rarity": 1.633,
+     "rarest": 2.8,
+     "decoys": 7,
+     "crossing_ratio": 0.364
+    },
+    "score": 26.8,
+    "band": "easy"
+   },
+   "created_at": "2026-12-06T18:48:42",
+   "attempts": 1,
+   "target": 15
+  },
+  {
+   "id": "4e1eab22",
+   "letters": [
+    "c",
+    "r",
+    "r",
+    "a",
+    "e",
+    "e"
+   ],
+   "words": [
+    {
+     "word": "career",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "are",
+     "row": 1,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "care",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "era",
+     "row": 1,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "car",
+     "row": 0,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "rear",
+     "row": 0,
+     "col": 5,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "medium",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "racer",
+    "carer",
+    "race",
+    "rare",
+    "acre",
+    "carr",
+    "acer",
+    "cree",
+    "ear",
+    "arc",
+    "ace",
+    "err",
+    "rea",
+    "ere",
+    "cee",
+    "ree",
+    "aer"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 3.8333333333333335,
+     "rarity": 0.68,
+     "rarest": 1.57,
+     "decoys": 10,
+     "crossing_ratio": 0.4
+    },
+    "score": 30.2,
+    "band": "easy"
+   },
+   "created_at": "2026-12-06T18:48:41",
+   "attempts": 1,
+   "target": 29.5
+  },
+  {
+   "id": "b703c6cf",
+   "letters": [
+    "r",
+    "v",
+    "o",
+    "b",
+    "a"
+   ],
+   "words": [
+    {
+     "word": "bravo",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "rob",
+     "row": 1,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "ova",
+     "row": 0,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "boa",
+     "row": 0,
+     "col": 1,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "boar",
+    "bora",
+    "bar",
+    "orb",
+    "ora",
+    "bor",
+    "oar",
+    "rab"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 3.5,
+     "rarity": 2.383,
+     "rarest": 2.83,
+     "decoys": 4,
+     "crossing_ratio": 0.273
+    },
+    "score": 31.2,
+    "band": "easy"
+   },
+   "created_at": "2026-12-06T18:48:41",
+   "attempts": 1,
+   "target": 31.4
+  },
+  {
+   "id": "6454d05f",
+   "letters": [
+    "e",
+    "p",
+    "l",
+    "s",
+    "i"
+   ],
+   "words": [
+    {
+     "word": "piles",
+     "row": 1,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "isle",
+     "row": 0,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "slip",
+     "row": 0,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "pile",
+     "row": 1,
+     "col": 0,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "spiel",
+    "plies",
+    "lies",
+    "lips",
+    "pies",
+    "lisp",
+    "lie",
+    "pie",
+    "lip",
+    "les",
+    "sip",
+    "psi",
+    "lei",
+    "lis",
+    "sie",
+    "pes",
+    "sil",
+    "els",
+    "pis",
+    "ies"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 4.25,
+     "rarity": 2.04,
+     "rarest": 2.41,
+     "decoys": 11,
+     "crossing_ratio": 0.214
+    },
+    "score": 34.2,
+    "band": "easy"
+   },
+   "created_at": "2026-12-06T18:48:41",
+   "attempts": 1,
+   "target": 33.3
+  },
+  {
+   "id": "949a719c",
+   "letters": [
+    "r",
+    "e",
+    "t",
+    "b",
+    "i"
+   ],
+   "words": [
+    {
+     "word": "tribe",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "tire",
+     "row": 0,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "brit",
+     "row": 0,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "rite",
+     "row": 1,
+     "col": 0,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "biter",
+    "tiber",
+    "bite",
+    "tier",
+    "bret",
+    "reit",
+    "bit",
+    "bet",
+    "tie",
+    "tri",
+    "rib",
+    "ter",
+    "ire",
+    "ret",
+    "ber",
+    "reb",
+    "rit",
+    "rie"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 4.25,
+     "rarity": 2.16,
+     "rarest": 2.41,
+     "decoys": 11,
+     "crossing_ratio": 0.214
+    },
+    "score": 35.2,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:41",
+   "attempts": 1,
+   "target": 35.2
+  },
+  {
+   "id": "92ce8263",
+   "letters": [
+    "p",
+    "r",
+    "s",
+    "p",
+    "o"
+   ],
+   "words": [
+    {
+     "word": "props",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "prop",
+     "row": 0,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "pops",
+     "row": 0,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "pop",
+     "row": 0,
+     "col": 0,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "pros",
+    "pro",
+    "pos",
+    "sop",
+    "ors"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 4,
+     "rarity": 1.925,
+     "rarest": 2.28,
+     "decoys": 2,
+     "crossing_ratio": 0.333
+    },
+    "score": 26.8,
+    "band": "easy"
+   },
+   "created_at": "2026-12-06T18:48:42",
+   "attempts": 1,
+   "target": 19.1
+  },
+  {
+   "id": "eb6c489c",
+   "letters": [
+    "p",
+    "n",
+    "a",
+    "s",
+    "w"
+   ],
+   "words": [
+    {
+     "word": "spawn",
+     "row": 1,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "swap",
+     "row": 1,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "span",
+     "row": 4,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "swan",
+     "row": 0,
+     "col": 4,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "pawns",
+    "snap",
+    "pans",
+    "paws",
+    "wasp",
+    "naps",
+    "sawn",
+    "was",
+    "saw",
+    "san",
+    "pan",
+    "spa",
+    "nap",
+    "wan",
+    "sap",
+    "pas",
+    "nas",
+    "paw",
+    "ans",
+    "naw",
+    "aws",
+    "asp",
+    "wap",
+    "swa"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 4.25,
+     "rarity": 2.192,
+     "rarest": 2.62,
+     "decoys": 17,
+     "crossing_ratio": 0.214
+    },
+    "score": 38.5,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:41",
+   "attempts": 1,
+   "target": 39.0
+  },
+  {
+   "id": "bbd393ef",
+   "letters": [
+    "o",
+    "t",
+    "p",
+    "n",
+    "i",
+    "o"
+   ],
+   "words": [
+    {
+     "word": "option",
+     "row": 2,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "onto",
+     "row": 1,
+     "col": 6,
+     "dir": "V"
+    },
+    {
+     "word": "too",
+     "row": 4,
+     "col": 4,
+     "dir": "H"
+    },
+    {
+     "word": "point",
+     "row": 0,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "pint",
+     "row": 2,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "into",
+     "row": 5,
+     "col": 0,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "medium",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "potion",
+    "pinto",
+    "pont",
+    "toon",
+    "pino",
+    "not",
+    "top",
+    "tip",
+    "ton",
+    "pin",
+    "pit",
+    "ion",
+    "tin",
+    "opt",
+    "nip",
+    "nit",
+    "toi",
+    "poi",
+    "pon"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.333333333333333,
+     "rarity": 0.862,
+     "rarest": 2.34,
+     "decoys": 13,
+     "crossing_ratio": 0.3
+    },
+    "score": 40.8,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:43",
+   "attempts": 1,
+   "target": 40.9
+  },
+  {
+   "id": "a166d472",
+   "letters": [
+    "e",
+    "a",
+    "p",
+    "l",
+    "c",
+    "a"
+   ],
+   "words": [
+    {
+     "word": "palace",
+     "row": 4,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "cap",
+     "row": 3,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "place",
+     "row": 1,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "pale",
+     "row": 2,
+     "col": 2,
+     "dir": "H"
+    },
+    {
+     "word": "cape",
+     "row": 3,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "lap",
+     "row": 0,
+     "col": 2,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "medium",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "pace",
+    "plea",
+    "leap",
+    "lace",
+    "alec",
+    "clap",
+    "ace",
+    "cal",
+    "pal",
+    "pac",
+    "ale",
+    "lea",
+    "pea",
+    "ala",
+    "ape",
+    "apa",
+    "lac",
+    "alp",
+    "cel"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.166666666666667,
+     "rarity": 1.462,
+     "rarest": 1.92,
+     "decoys": 16,
+     "crossing_ratio": 0.333
+    },
+    "score": 43.1,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:42",
+   "attempts": 1,
+   "target": 42.8
+  },
+  {
+   "id": "d656bd98",
+   "letters": [
+    "c",
+    "a",
+    "l",
+    "p",
+    "s"
+   ],
+   "words": [
+    {
+     "word": "scalp",
+     "row": 3,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "alps",
+     "row": 0,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "clasp",
+     "row": 1,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "pals",
+     "row": 1,
+     "col": 4,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "claps",
+    "caps",
+    "slap",
+    "laps",
+    "clap",
+    "pacs",
+    "lacs",
+    "cap",
+    "las",
+    "lap",
+    "cal",
+    "pal",
+    "spa",
+    "pac",
+    "sac",
+    "sap",
+    "pas",
+    "cas",
+    "sal",
+    "als",
+    "lac",
+    "alp",
+    "asp",
+    "sla"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 4.5,
+     "rarity": 2.575,
+     "rarest": 2.9,
+     "decoys": 20,
+     "crossing_ratio": 0.286
+    },
+    "score": 44.9,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:42",
+   "attempts": 1,
+   "target": 44.7
+  },
+  {
+   "id": "04491eed",
+   "letters": [
+    "a",
+    "m",
+    "r",
+    "e",
+    "f"
+   ],
+   "words": [
+    {
+     "word": "frame",
+     "row": 1,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "farm",
+     "row": 1,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "fare",
+     "row": 0,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "fear",
+     "row": 0,
+     "col": 4,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "easy",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "famer",
+    "fame",
+    "mare",
+    "amer",
+    "are",
+    "far",
+    "arm",
+    "era",
+    "ear",
+    "mar",
+    "ram",
+    "ref",
+    "mae",
+    "fam",
+    "rea",
+    "mer",
+    "fra",
+    "fer",
+    "ame",
+    "fae",
+    "aer"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 4.25,
+     "rarity": 1.445,
+     "rarest": 2.06,
+     "decoys": 14,
+     "crossing_ratio": 0.214
+    },
+    "score": 28.7,
+    "band": "easy"
+   },
+   "created_at": "2026-12-06T18:48:41",
+   "attempts": 1,
+   "target": 28.6
+  },
+  {
+   "id": "94f7d133",
+   "letters": [
+    "n",
+    "h",
+    "i",
+    "e",
+    "e",
+    "r"
+   ],
+   "words": [
+    {
+     "word": "herein",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "here",
+     "row": 3,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "rhine",
+     "row": 5,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "ire",
+     "row": 3,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "hen",
+     "row": 1,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "heir",
+     "row": 0,
+     "col": 2,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "medium",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "irene",
+    "hire",
+    "rein",
+    "hier",
+    "nier",
+    "her",
+    "nee",
+    "ere",
+    "hei",
+    "ree",
+    "hin",
+    "ner",
+    "nei",
+    "rie",
+    "rhe",
+    "hie"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.166666666666667,
+     "rarity": 2.07,
+     "rarest": 2.78,
+     "decoys": 5,
+     "crossing_ratio": 0.316
+    },
+    "score": 48.7,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:43",
+   "attempts": 1,
+   "target": 48.4
+  },
+  {
+   "id": "303bec24",
+   "letters": [
+    "s",
+    "e",
+    "r",
+    "f",
+    "e",
+    "u"
+   ],
+   "words": [
+    {
+     "word": "refuse",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "reefs",
+     "row": 0,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "sure",
+     "row": 0,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "fuse",
+     "row": 1,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "fees",
+     "row": 4,
+     "col": 2,
+     "dir": "H"
+    },
+    {
+     "word": "free",
+     "row": 0,
+     "col": 4,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "medium",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "reuse",
+    "frees",
+    "user",
+    "surf",
+    "reef",
+    "refs",
+    "rees",
+    "ruse",
+    "seer",
+    "furs",
+    "see",
+    "use",
+    "fee",
+    "fur",
+    "ref",
+    "res",
+    "sur",
+    "rue",
+    "ser",
+    "ers",
+    "ere",
+    "fer",
+    "urs",
+    "ure",
+    "ree",
+    "fes",
+    "feu"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.5,
+     "rarity": 1.467,
+     "rarest": 2.64,
+     "decoys": 19,
+     "crossing_ratio": 0.286
+    },
+    "score": 50.4,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:41",
+   "attempts": 1,
+   "target": 50.3
+  },
+  {
+   "id": "aa86c10d",
+   "letters": [
+    "e",
+    "c",
+    "x",
+    "u",
+    "e",
+    "e",
+    "t"
+   ],
+   "words": [
+    {
+     "word": "execute",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "cut",
+     "row": 2,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "tue",
+     "row": 4,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "cue",
+     "row": 0,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "cute",
+     "row": 2,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "tee",
+     "row": 2,
+     "col": 5,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "hard",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "tec",
+    "cee",
+    "tux"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 7,
+     "grid_words": 6,
+     "mean_len": 3.8333333333333335,
+     "rarity": 1.892,
+     "rarest": 2.76,
+     "decoys": 0,
+     "crossing_ratio": 0.4
+    },
+    "score": 52.5,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:42",
+   "attempts": 1,
+   "target": 52.2
+  },
+  {
+   "id": "7ad0d633",
+   "letters": [
+    "s",
+    "p",
+    "s",
+    "e",
+    "u",
+    "o"
+   ],
+   "words": [
+    {
+     "word": "spouse",
+     "row": 5,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "pose",
+     "row": 3,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "soup",
+     "row": 3,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "posse",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "uses",
+     "row": 0,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "poses",
+     "row": 3,
+     "col": 0,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "medium",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "pesos",
+    "soups",
+    "opus",
+    "sous",
+    "sues",
+    "peso",
+    "use",
+    "ups",
+    "pos",
+    "sup",
+    "poe",
+    "uss",
+    "sos",
+    "ses",
+    "pus",
+    "pes",
+    "oss",
+    "soe",
+    "sop",
+    "sou",
+    "ess",
+    "ope"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.666666666666667,
+     "rarity": 1.992,
+     "rarest": 2.82,
+     "decoys": 15,
+     "crossing_ratio": 0.368
+    },
+    "score": 54.5,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:41",
+   "attempts": 1,
+   "target": 54.1
+  },
+  {
+   "id": "62701883",
+   "letters": [
+    "o",
+    "i",
+    "f",
+    "y",
+    "t",
+    "n"
+   ],
+   "words": [
+    {
+     "word": "notify",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "ion",
+     "row": 3,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "not",
+     "row": 5,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "fit",
+     "row": 1,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "into",
+     "row": 2,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "tony",
+     "row": 0,
+     "col": 5,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "medium",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "nifty",
+    "tiny",
+    "font",
+    "toy",
+    "ton",
+    "tin",
+    "fin",
+    "yin",
+    "oft",
+    "nit",
+    "toi",
+    "yon",
+    "foy"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 3.8333333333333335,
+     "rarity": 0.955,
+     "rarest": 2.27,
+     "decoys": 10,
+     "crossing_ratio": 0.278
+    },
+    "score": 37.1,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:43",
+   "attempts": 1,
+   "target": 38.0
+  },
+  {
+   "id": "17692704",
+   "letters": [
+    "s",
+    "e",
+    "v",
+    "h",
+    "s",
+    "e",
+    "l"
+   ],
+   "words": [
+    {
+     "word": "shelves",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "she",
+     "row": 3,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "else",
+     "row": 5,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "eve",
+     "row": 3,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "less",
+     "row": 2,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "sees",
+     "row": 0,
+     "col": 6,
+     "dir": "V"
+    },
+    {
+     "word": "vessel",
+     "row": 0,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "lee",
+     "row": 0,
+     "col": 8,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "hard",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "heels",
+    "elves",
+    "elses",
+    "heel",
+    "shes",
+    "eels",
+    "lees",
+    "see",
+    "les",
+    "hes",
+    "ses",
+    "eel",
+    "lev",
+    "vee",
+    "els",
+    "ess",
+    "shs",
+    "ves"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 7,
+     "grid_words": 8,
+     "mean_len": 4.25,
+     "rarity": 1.15,
+     "rarest": 2.24,
+     "decoys": 11,
+     "crossing_ratio": 0.308
+    },
+    "score": 57.3,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:42",
+   "attempts": 1,
+   "target": 57.9
+  },
+  {
+   "id": "e108fd5f",
+   "letters": [
+    "u",
+    "b",
+    "s",
+    "l",
+    "m",
+    "a"
+   ],
+   "words": [
+    {
+     "word": "albums",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "alum",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "slam",
+     "row": 0,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "slab",
+     "row": 2,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "lamb",
+     "row": 0,
+     "col": 2,
+     "dir": "H"
+    },
+    {
+     "word": "labs",
+     "row": 5,
+     "col": 3,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "medium",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "album",
+    "lambs",
+    "albus",
+    "balm",
+    "slum",
+    "bums",
+    "maul",
+    "alms",
+    "bus",
+    "sub",
+    "sam",
+    "lab",
+    "sum",
+    "las",
+    "abu",
+    "bum",
+    "bam",
+    "mal",
+    "mas",
+    "sal",
+    "lam",
+    "als",
+    "bas",
+    "bal",
+    "ams",
+    "mau",
+    "mus",
+    "sma",
+    "sla",
+    "sab",
+    "alb",
+    "ula",
+    "aum",
+    "lum"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.333333333333333,
+     "rarity": 2.202,
+     "rarest": 2.75,
+     "decoys": 21,
+     "crossing_ratio": 0.238
+    },
+    "score": 56.9,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:43",
+   "attempts": 1,
+   "target": 59.8
+  },
+  {
+   "id": "65b66827",
+   "letters": [
+    "y",
+    "t",
+    "t",
+    "a",
+    "e",
+    "b",
+    "r"
+   ],
+   "words": [
+    {
+     "word": "battery",
+     "row": 2,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "tear",
+     "row": 1,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "treat",
+     "row": 4,
+     "col": 4,
+     "dir": "H"
+    },
+    {
+     "word": "beat",
+     "row": 2,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "rate",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "year",
+     "row": 2,
+     "col": 7,
+     "dir": "V"
+    },
+    {
+     "word": "bear",
+     "row": 0,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "treaty",
+     "row": 4,
+     "col": 4,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "hard",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "batter",
+    "betray",
+    "betty",
+    "brett",
+    "bayer",
+    "teary",
+    "batty",
+    "tetra",
+    "tater",
+    "beta",
+    "bare",
+    "tray",
+    "tate",
+    "tyre",
+    "brat",
+    "trey",
+    "tart",
+    "bray",
+    "bret",
+    "arty",
+    "baer",
+    "bate",
+    "ayer",
+    "tera",
+    "batt",
+    "are",
+    "yet",
+    "try",
+    "art",
+    "eat",
+    "bar",
+    "bet",
+    "bay",
+    "tea",
+    "ray",
+    "era",
+    "ear",
+    "bye",
+    "ate",
+    "bat",
+    "yea",
+    "rat",
+    "tab",
+    "aye",
+    "tar",
+    "bae",
+    "rye",
+    "tae",
+    "eta",
+    "yer",
+    "tat",
+    "bey",
+    "rea",
+    "ter",
+    "ret",
+    "tay",
+    "tra",
+    "ber",
+    "rab",
+    "reb",
+    "ary",
+    "yar",
+    "aer",
+    "tye",
+    "yat"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 7,
+     "grid_words": 8,
+     "mean_len": 4.75,
+     "rarity": 1.156,
+     "rarest": 1.69,
+     "decoys": 40,
+     "crossing_ratio": 0.385
+    },
+    "score": 63.5,
+    "band": "hard"
+   },
+   "created_at": "2026-12-06T18:48:43",
+   "attempts": 1,
+   "target": 61.7
+  },
+  {
+   "id": "1bdc1490",
+   "letters": [
+    "r",
+    "r",
+    "e",
+    "o",
+    "y",
+    "g",
+    "c"
+   ],
+   "words": [
+    {
+     "word": "grocery",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "gore",
+     "row": 2,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "ore",
+     "row": 2,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "roger",
+     "row": 2,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "grey",
+     "row": 5,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "core",
+     "row": 1,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "roe",
+     "row": 4,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "cry",
+     "row": 0,
+     "col": 6,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "hard",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "grocer",
+    "crore",
+    "rory",
+    "ogre",
+    "gory",
+    "gyro",
+    "yore",
+    "goer",
+    "ego",
+    "reg",
+    "geo",
+    "rye",
+    "err",
+    "yer",
+    "cor",
+    "roc",
+    "coe",
+    "coy",
+    "ger",
+    "cog",
+    "orc",
+    "yeo",
+    "cro",
+    "rog",
+    "gor",
+    "grr",
+    "erg"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 7,
+     "grid_words": 8,
+     "mean_len": 4.125,
+     "rarity": 1.808,
+     "rarest": 2.56,
+     "decoys": 14,
+     "crossing_ratio": 0.348
+    },
+    "score": 64.0,
+    "band": "hard"
+   },
+   "created_at": "2026-12-06T18:48:43",
+   "attempts": 1,
+   "target": 63.6
+  },
+  {
+   "id": "90fc787d",
+   "letters": [
+    "r",
+    "a",
+    "l",
+    "s",
+    "y",
+    "e"
+   ],
+   "words": [
+    {
+     "word": "layers",
+     "row": 4,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "real",
+     "row": 1,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "laser",
+     "row": 0,
+     "col": 7,
+     "dir": "V"
+    },
+    {
+     "word": "year",
+     "row": 1,
+     "col": 5,
+     "dir": "H"
+    },
+    {
+     "word": "years",
+     "row": 1,
+     "col": 5,
+     "dir": "H"
+    },
+    {
+     "word": "layer",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "medium",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "slayer",
+    "relays",
+    "early",
+    "relay",
+    "earls",
+    "reals",
+    "sayer",
+    "easy",
+    "sale",
+    "ears",
+    "seal",
+    "rely",
+    "earl",
+    "rays",
+    "yale",
+    "lays",
+    "lars",
+    "slay",
+    "lear",
+    "eras",
+    "sera",
+    "ares",
+    "ales",
+    "lyra",
+    "ayer",
+    "sear",
+    "lyre",
+    "are",
+    "say",
+    "yes",
+    "sea",
+    "ray",
+    "era",
+    "lay",
+    "ear",
+    "las",
+    "yea",
+    "les",
+    "aye",
+    "res",
+    "ale",
+    "lea",
+    "rye",
+    "yrs",
+    "ser",
+    "sal",
+    "sly",
+    "als",
+    "yer",
+    "rea",
+    "ars",
+    "ras",
+    "ers",
+    "sar",
+    "rel",
+    "aes",
+    "ley",
+    "els",
+    "sla",
+    "aly",
+    "eas",
+    "ary",
+    "yar",
+    "aer",
+    "lar",
+    "yas",
+    "lye",
+    "ase",
+    "lys"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.833333333333333,
+     "rarity": 0.952,
+     "rarest": 1.83,
+     "decoys": 42,
+     "crossing_ratio": 0.333
+    },
+    "score": 47.7,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:43",
+   "attempts": 1,
+   "target": 47.5
+  },
+  {
+   "id": "47a17c98",
+   "letters": [
+    "c",
+    "m",
+    "b",
+    "e",
+    "d",
+    "l",
+    "i"
+   ],
+   "words": [
+    {
+     "word": "climbed",
+     "row": 0,
+     "col": 2,
+     "dir": "H"
+    },
+    {
+     "word": "lime",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "dice",
+     "row": 0,
+     "col": 8,
+     "dir": "V"
+    },
+    {
+     "word": "idle",
+     "row": 3,
+     "col": 5,
+     "dir": "H"
+    },
+    {
+     "word": "lied",
+     "row": 2,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "mile",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "limb",
+     "row": 2,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "climb",
+     "row": 1,
+     "col": 1,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "hard",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "medic",
+    "mild",
+    "mice",
+    "dime",
+    "iced",
+    "demi",
+    "bile",
+    "bled",
+    "lice",
+    "diem",
+    "clem",
+    "meld",
+    "bide",
+    "led",
+    "bed",
+    "ice",
+    "lie",
+    "mid",
+    "bid",
+    "med",
+    "lid",
+    "mel",
+    "mil",
+    "dim",
+    "bel",
+    "elm",
+    "lim",
+    "deb",
+    "lei",
+    "ide",
+    "ied",
+    "cel",
+    "mib"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 7,
+     "grid_words": 8,
+     "mean_len": 4.5,
+     "rarity": 2.014,
+     "rarest": 2.3,
+     "decoys": 23,
+     "crossing_ratio": 0.346
+    },
+    "score": 69.8,
+    "band": "hard"
+   },
+   "created_at": "2026-12-06T18:48:42",
+   "attempts": 1,
+   "target": 67.4
+  },
+  {
+   "id": "c0eacc81",
+   "letters": [
+    "e",
+    "s",
+    "p",
+    "a",
+    "p",
+    "w",
+    "d"
+   ],
+   "words": [
+    {
+     "word": "swapped",
+     "row": 2,
+     "col": 2,
+     "dir": "H"
+    },
+    {
+     "word": "swap",
+     "row": 2,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "wade",
+     "row": 4,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "saw",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "apes",
+     "row": 2,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "peas",
+     "row": 2,
+     "col": 6,
+     "dir": "V"
+    },
+    {
+     "word": "sea",
+     "row": 5,
+     "col": 6,
+     "dir": "H"
+    },
+    {
+     "word": "paws",
+     "row": 0,
+     "col": 0,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "hard",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "spade",
+    "dawes",
+    "sawed",
+    "pads",
+    "wasp",
+    "sped",
+    "spew",
+    "sade",
+    "pews",
+    "awed",
+    "pape",
+    "peds",
+    "weds",
+    "was",
+    "sad",
+    "ads",
+    "des",
+    "pad",
+    "spa",
+    "awe",
+    "das",
+    "wed",
+    "sap",
+    "wes",
+    "pas",
+    "pea",
+    "dew",
+    "pep",
+    "ape",
+    "paw",
+    "sew",
+    "pew",
+    "dae",
+    "pap",
+    "aws",
+    "daw",
+    "asp",
+    "pes",
+    "aes",
+    "ade",
+    "sed",
+    "ped",
+    "awd",
+    "eas",
+    "dap",
+    "wap",
+    "aed",
+    "ase",
+    "swa"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 7,
+     "grid_words": 8,
+     "mean_len": 4.125,
+     "rarity": 1.973,
+     "rarest": 2.63,
+     "decoys": 27,
+     "crossing_ratio": 0.32
+    },
+    "score": 70.2,
+    "band": "hard"
+   },
+   "created_at": "2026-12-06T18:48:42",
+   "attempts": 1,
+   "target": 69.3
+  },
+  {
+   "id": "15192682",
+   "letters": [
+    "s",
+    "m",
+    "a",
+    "r",
+    "m",
+    "h",
+    "e"
+   ],
+   "words": [
+    {
+     "word": "hammers",
+     "row": 4,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "marsh",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "smear",
+     "row": 0,
+     "col": 8,
+     "dir": "V"
+    },
+    {
+     "word": "same",
+     "row": 1,
+     "col": 6,
+     "dir": "H"
+    },
+    {
+     "word": "share",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "hear",
+     "row": 2,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "arms",
+     "row": 0,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "hears",
+     "row": 2,
+     "col": 1,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "hard",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "hammer",
+    "shame",
+    "shear",
+    "harms",
+    "asher",
+    "harem",
+    "mares",
+    "hares",
+    "hamer",
+    "reams",
+    "harm",
+    "ears",
+    "mars",
+    "emma",
+    "hers",
+    "mesh",
+    "rams",
+    "rash",
+    "hare",
+    "mare",
+    "mash",
+    "mesa",
+    "sham",
+    "seam",
+    "ames",
+    "shea",
+    "ahem",
+    "eras",
+    "sera",
+    "ares",
+    "amer",
+    "rhea",
+    "sher",
+    "hams",
+    "sear",
+    "mems",
+    "are",
+    "has",
+    "her",
+    "she",
+    "sea",
+    "arm",
+    "era",
+    "sam",
+    "ear",
+    "mar",
+    "ram",
+    "ash",
+    "ham",
+    "hes",
+    "res",
+    "mae",
+    "mas",
+    "ser",
+    "ems",
+    "sha",
+    "rea",
+    "mer",
+    "hem",
+    "ars",
+    "ras",
+    "ers",
+    "sar",
+    "ams",
+    "rah",
+    "aes",
+    "mes",
+    "ame",
+    "sma",
+    "mem",
+    "eas",
+    "ahs",
+    "aer",
+    "ase",
+    "sah",
+    "rhe"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 7,
+     "grid_words": 8,
+     "mean_len": 4.875,
+     "rarity": 1.566,
+     "rarest": 2.69,
+     "decoys": 51,
+     "crossing_ratio": 0.31
+    },
+    "score": 73.4,
+    "band": "hard"
+   },
+   "created_at": "2026-12-06T18:48:43",
+   "attempts": 1,
+   "target": 71.2
+  },
+  {
+   "id": "3e8f858c",
+   "letters": [
+    "t",
+    "m",
+    "r",
+    "g",
+    "a",
+    "n",
+    "e"
+   ],
+   "words": [
+    {
+     "word": "garment",
+     "row": 2,
+     "col": 2,
+     "dir": "H"
+    },
+    {
+     "word": "anger",
+     "row": 0,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "magnet",
+     "row": 0,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "grant",
+     "row": 4,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "range",
+     "row": 2,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "german",
+     "row": 6,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "gamer",
+     "row": 4,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "great",
+     "row": 8,
+     "col": 0,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "hard",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "garnet",
+    "manger",
+    "argent",
+    "marten",
+    "meant",
+    "agent",
+    "arent",
+    "mater",
+    "grate",
+    "marge",
+    "tamer",
+    "mange",
+    "game",
+    "team",
+    "name",
+    "mean",
+    "near",
+    "term",
+    "rate",
+    "meat",
+    "rent",
+    "mate",
+    "earn",
+    "gate",
+    "gear",
+    "tear",
+    "rage",
+    "neat",
+    "amen",
+    "gram",
+    "meta",
+    "rang",
+    "mart",
+    "rant",
+    "mare",
+    "tang",
+    "tame",
+    "tram",
+    "ante",
+    "mane",
+    "germ",
+    "gent",
+    "meng",
+    "mage",
+    "amer",
+    "tera",
+    "tern",
+    "gant",
+    "mang",
+    "etna",
+    "teng",
+    "tarn",
+    "gare",
+    "are",
+    "get",
+    "man",
+    "men",
+    "age",
+    "art",
+    "eat",
+    "met",
+    "ten",
+    "ran",
+    "net",
+    "arm",
+    "tea",
+    "era",
+    "tag",
+    "ear",
+    "ate",
+    "gen",
+    "mar",
+    "ram",
+    "rat",
+    "tan",
+    "gem",
+    "ant",
+    "mat",
+    "nat",
+    "mag",
+    "nam",
+    "reg",
+    "mae",
+    "tar",
+    "rag",
+    "tae",
+    "eta",
+    "rea",
+    "mer",
+    "tam",
+    "ter",
+    "nag",
+    "ret",
+    "tra",
+    "ger",
+    "gan",
+    "gar",
+    "nea",
+    "ame",
+    "amt",
+    "gat",
+    "nae",
+    "nar",
+    "gam",
+    "aer",
+    "gra",
+    "ner",
+    "arn",
+    "erg"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 7,
+     "grid_words": 8,
+     "mean_len": 5.5,
+     "rarity": 1.503,
+     "rarest": 2.41,
+     "decoys": 74,
+     "crossing_ratio": 0.222
+    },
+    "score": 76.5,
+    "band": "hard"
+   },
+   "created_at": "2026-12-06T18:48:43",
+   "attempts": 1,
+   "target": 73.1
+  },
+  {
+   "id": "c18bd183",
+   "letters": [
+    "r",
+    "s",
+    "t",
+    "e",
+    "h",
+    "a"
+   ],
+   "words": [
+    {
+     "word": "hearts",
+     "row": 4,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "trash",
+     "row": 1,
+     "col": 6,
+     "dir": "V"
+    },
+    {
+     "word": "share",
+     "row": 1,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "stare",
+     "row": 0,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "rates",
+     "row": 1,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "hates",
+     "row": 4,
+     "col": 1,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "",
+   "target_band": "medium",
+   "source": "baseline",
+   "model": "none",
+   "bonus_words": [
+    "haters",
+    "hearst",
+    "earths",
+    "heart",
+    "earth",
+    "tears",
+    "hears",
+    "heats",
+    "shear",
+    "haste",
+    "asher",
+    "hater",
+    "aster",
+    "hares",
+    "hear",
+    "rest",
+    "star",
+    "east",
+    "rate",
+    "hate",
+    "heat",
+    "seat",
+    "arts",
+    "ears",
+    "tear",
+    "rats",
+    "hart",
+    "hats",
+    "hers",
+    "eats",
+    "seth",
+    "rash",
+    "hare",
+    "shea",
+    "eras",
+    "teas",
+    "tsar",
+    "sera",
+    "ther",
+    "ares",
+    "rhea",
+    "sher",
+    "shat",
+    "rath",
+    "tera",
+    "sear",
+    "thar",
+    "tash",
+    "sate",
+    "thes",
+    "the",
+    "are",
+    "has",
+    "her",
+    "she",
+    "set",
+    "art",
+    "eat",
+    "sea",
+    "tea",
+    "era",
+    "sat",
+    "hat",
+    "ear",
+    "ate",
+    "rat",
+    "ash",
+    "hes",
+    "res",
+    "tar",
+    "tha",
+    "tae",
+    "ser",
+    "eta",
+    "sha",
+    "rea",
+    "ter",
+    "ars",
+    "ras",
+    "ret",
+    "ers",
+    "sar",
+    "het",
+    "tra",
+    "ast",
+    "rah",
+    "tas",
+    "ats",
+    "aes",
+    "tes",
+    "eas",
+    "ahs",
+    "aer",
+    "ths",
+    "ase",
+    "sah",
+    "rhe"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 5.166666666666667,
+     "rarity": 1.5,
+     "rarest": 2.09,
+     "decoys": 65,
+     "crossing_ratio": 0.24
+    },
+    "score": 56.5,
+    "band": "medium"
+   },
+   "created_at": "2026-12-06T18:48:43",
+   "attempts": 1,
+   "target": 57.0
+  }
+ ],
+ "curve_mae": 1.4
+}

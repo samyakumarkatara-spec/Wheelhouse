@@ -1,0 +1,55 @@
+# Words that pass the dictionary but should never appear in a level.
+# One per line. Profanity is also filtered by better-profanity at build time.
+# Slurs, crude body words, drug and violence words that read badly in a casual game:
+nazi
+rape
+raped
+rapes
+rapist
+kill
+kills
+killed
+dead
+die
+dies
+died
+drug
+drugs
+cocaine
+heroin
+porn
+sexy
+sex
+nude
+nudes
+bomb
+bombs
+gun
+guns
+suicide
+slave
+slaves
+pee
+poop
+puke
+vomit
+anal
+anus
+penis
+semen
+bra
+# common first names / brands that slip through as lowercase entries
+mary
+john
+paul
+mark
+bill
+jack
+pat
+sue
+ted
+dick
+paris
+patel
+rome
+brit

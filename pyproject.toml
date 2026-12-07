@@ -1,0 +1,11 @@
+[project]
+name = "wheelhouse"
+version = "0.1.0"
+description = "Agentic level generator for a word-connect puzzle game, with code-enforced checks, a reviewer agent, and playtest-calibrated difficulty"
+requires-python = ">=3.10"
+
+[project.scripts]
+wheelhouse = "wheelhouse.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

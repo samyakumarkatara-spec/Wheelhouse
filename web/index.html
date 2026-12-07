@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Wheelhouse — playtest</title>
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    --bg: #f6f1e7; --ink: #2b2622; --muted: #8a8178; --tile: #fffdf8; --line: #e3dacb;
+    --accent: #d9622b; --accent-ink: #fff; --found: #3d7a5a; --hint: #b98a2e;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+    font: 16px/1.4 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 440px; margin: 0 auto; min-height: 100%; display: flex; flex-direction: column; padding: 14px 16px 20px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; }
+  header h1 { font-size: 15px; letter-spacing: .14em; text-transform: uppercase; margin: 0; }
+  header .meta { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+  .theme { text-align: center; margin: 10px 0 4px; font-size: 13px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; min-height: 18px; }
+  .board { flex: 1; display: grid; place-items: center; min-height: 220px; }
+  .grid { display: grid; gap: 4px; }
+  .cell { width: var(--cs); height: var(--cs); border-radius: 7px; background: var(--tile); border: 1px solid var(--line);
+    display: grid; place-items: center; font-weight: 700; font-size: calc(var(--cs) * .55); text-transform: uppercase; }
+  .cell.empty { visibility: hidden; }
+  .cell.filled { background: var(--found); border-color: var(--found); color: #fff; animation: pop .25s ease; }
+  .cell.hinted { color: var(--hint); }
+  @keyframes pop { 50% { transform: scale(1.12); } }
+  .current { height: 44px; display: flex; justify-content: center; align-items: center; gap: 3px; margin: 6px 0; }
+  .current span { background: var(--accent); color: var(--accent-ink); font-weight: 700; padding: 6px 9px; border-radius: 6px; text-transform: uppercase; }
+  .current.shake { animation: shake .3s; }
+  .current.bonus span { background: var(--hint); }
+  @keyframes shake { 25% { transform: translateX(-6px) } 75% { transform: translateX(6px) } }
+  .wheel-wrap { position: relative; width: 260px; height: 260px; margin: 0 auto; touch-action: none; user-select: none; }
+  .wheel-bg { position: absolute; inset: 0; border-radius: 50%; background: var(--tile); border: 1px solid var(--line); }
+  .letter { position: absolute; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; display: grid; place-items: center;
+    font-size: 26px; font-weight: 800; text-transform: uppercase; cursor: pointer; transition: background .1s, color .1s; }
+  .letter.on { background: var(--accent); color: var(--accent-ink); }
+  svg.trail { position: absolute; inset: 0; pointer-events: none; }
+  .actions { display: flex; justify-content: center; gap: 10px; margin-top: 14px; }
+  button { font: inherit; font-size: 14px; border: 1px solid var(--line); background: var(--tile); color: var(--ink);
+    padding: 8px 14px; border-radius: 999px; cursor: pointer; }
+  button.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .status { text-align: center; color: var(--muted); font-size: 13px; min-height: 20px; margin-top: 8px; }
+  .overlay { position: fixed; inset: 0; background: rgba(43,38,34,.45); display: none; place-items: center; padding: 20px; }
+  .overlay.show { display: grid; }
+  .card { background: var(--bg); border-radius: 16px; padding: 22px; width: 100%; max-width: 360px; text-align: center; }
+  .card h2 { margin: 0 0 6px; font-size: 20px; }
+  .card p { margin: 6px 0 14px; color: var(--muted); font-size: 14px; }
+  .card input { font: inherit; width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); margin-bottom: 12px; background: var(--tile); }
+  .card .row { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+  footer { display: flex; justify-content: space-between; margin-top: 14px; font-size: 12px; color: var(--muted); }
+  footer a { color: var(--muted); cursor: pointer; text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Wheelhouse</h1>
+    <div class="meta"><span id="lvl">–</span> · <span id="clock">0:00</span></div>
+  </header>
+  <div class="theme" id="theme"></div>
+  <div class="board"><div class="grid" id="grid"></div></div>
+  <div class="current" id="current"></div>
+  <div class="wheel-wrap" id="wheel">
+    <div class="wheel-bg"></div>
+    <svg class="trail" id="trail" viewBox="0 0 260 260"><polyline id="line" fill="none" stroke="#d9622b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/></svg>
+  </div>
+  <div class="actions">
+    <button id="shuffle">Shuffle</button>
+    <button id="hint">Hint</button>
+    <button id="skip">Give up</button>
+  </div>
+  <div class="status" id="status"></div>
+  <footer>
+    <span id="progress"></span>
+    <span><a id="export">Export results</a> · <a id="loadbtn">Load pack</a></span>
+  </footer>
+  <input type="file" id="file" accept=".json" hidden>
+</main>
+
+<div class="overlay" id="start">
+  <div class="card">
+    <h2>Playtest</h2>
+    <p>Find every word in the grid by dragging across the letters (or tapping them, then tapping the last letter again).
+       Hints reveal a letter. Your solve times are saved on this device; tap “Export results” at the end and send the file back.</p>
+    <input id="player" placeholder="Your name" autocomplete="off">
+    <div class="row"><button class="primary" id="go">Start</button></div>
+  </div>
+</div>
+<div class="overlay" id="done">
+  <div class="card">
+    <h2 id="doneTitle">Level complete</h2>
+    <p id="doneText"></p>
+    <div class="row"><button class="primary" id="next">Next level</button></div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const KEY = "wheelhouse-playtest-v1";
+  const store = (() => {
+    try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; }
+  })();
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch {} };
+
+  let pack = null, idx = 0, level = null, found = new Set(), revealed = new Set(), bonus = new Set();
+  let hints = 0, t0 = 0, timer = null, letters = [], sel = [], dragging = false;
+
+  // ---------- pack loading ----------
+  async function loadDefault() {
+    try {
+      const r = await fetch("pack.json", { cache: "no-store" });
+      if (r.ok) return setPack(await r.json());
+    } catch {}
+    $("status").textContent = "No pack.json found. Tap “Load pack” to pick a pack file.";
+  }
+  function setPack(p) {
+    pack = p;
+    store.pack = p.name || "pack";
+    store.results = store.results || [];
+    const done = new Set(store.results.filter(r => r.pack === store.pack).map(r => r.level_id));
+    idx = pack.levels.findIndex(l => !done.has(l.id));
+    if (idx < 0) idx = 0;
+    save();
+    if (!store.player) $("start").classList.add("show"); else startLevel();
+  }
+  $("loadbtn").onclick = () => $("file").click();
+  $("file").onchange = async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    try { setPack(JSON.parse(await f.text())); } catch { $("status").textContent = "That file is not a pack."; }
+  };
+  $("go").onclick = () => {
+    store.player = $("player").value.trim() || "anonymous"; save();
+    $("start").classList.remove("show"); startLevel();
+  };
+
+  // ---------- grid ----------
+  function cellsOf(p) {
+    return [...p.word].map((ch, i) => p.dir === "H" ? [p.row, p.col + i, ch] : [p.row + i, p.col, ch]);
+  }
+  function drawGrid() {
+    const ps = level.words, map = new Map();
+    let R = 0, C = 0;
+    ps.forEach(p => cellsOf(p).forEach(([r, c, ch]) => { map.set(r + "," + c, ch); R = Math.max(R, r + 1); C = Math.max(C, c + 1); }));
+    const open = new Set();
+    ps.filter(p => found.has(p.word)).forEach(p => cellsOf(p).forEach(([r, c]) => open.add(r + "," + c)));
+    const cs = Math.min(40, Math.floor(Math.min(380 / C, 250 / R)) - 4);
+    const g = $("grid");
+    g.style.setProperty("--cs", cs + "px");
+    g.style.gridTemplateColumns = `repeat(${C}, ${cs}px)`;
+    g.innerHTML = "";
+    for (let r = 0; r < R; r++) for (let c = 0; c < C; c++) {
+      const k = r + "," + c, d = document.createElement("div");
+      if (!map.has(k)) d.className = "cell empty";
+      else if (open.has(k)) { d.className = "cell filled"; d.textContent = map.get(k); }
+      else if (revealed.has(k)) { d.className = "cell hinted"; d.textContent = map.get(k); }
+      else d.className = "cell";
+      g.appendChild(d);
+    }
+  }
+
+  // ---------- wheel ----------
+  function drawWheel() {
+    const w = $("wheel");
+    w.querySelectorAll(".letter").forEach(n => n.remove());
+    const n = letters.length, R = 92;
+    letters.forEach((ch, i) => {
+      const a = -Math.PI / 2 + (2 * Math.PI * i) / n, d = document.createElement("div");
+      d.className = "letter"; d.textContent = ch; d.dataset.i = i;
+      d.style.left = 130 + R * Math.cos(a) + "px"; d.style.top = 130 + R * Math.sin(a) + "px";
+      w.appendChild(d);
+    });
+    paintSel();
+  }
+  function paintSel() {
+    document.querySelectorAll(".letter").forEach(n => n.classList.toggle("on", sel.includes(+n.dataset.i)));
+    $("current").className = "current";
+    $("current").innerHTML = sel.map(i => `<span>${letters[i]}</span>`).join("");
+    const pts = sel.map(i => { const n = document.querySelector(`.letter[data-i="${i}"]`); return parseFloat(n.style.left) + "," + parseFloat(n.style.top); });
+    $("line").setAttribute("points", pts.join(" "));
+  }
+  function letterAt(x, y) {
+    const el = document.elementFromPoint(x, y);
+    return el && el.classList.contains("letter") ? +el.dataset.i : null;
+  }
+  const wheel = $("wheel");
+  wheel.addEventListener("pointerdown", (e) => {
+    const i = letterAt(e.clientX, e.clientY); if (i === null) return;
+    if (!dragging && sel.length && sel[sel.length - 1] === i) { submit(); return; } // tap last letter again = submit
+    dragging = true; wheel.setPointerCapture(e.pointerId);
+    if (!sel.includes(i)) { sel.push(i); paintSel(); }
+  });
+  wheel.addEventListener("pointermove", (e) => {
+    if (!dragging) return;
+    const i = letterAt(e.clientX, e.clientY);
+    if (i === null) return;
+    if (sel.length > 1 && sel[sel.length - 2] === i) { sel.pop(); paintSel(); }       // drag back = undo
+    else if (!sel.includes(i)) { sel.push(i); paintSel(); }
+  });
+  wheel.addEventListener("pointerup", () => {
+    if (!dragging) return; dragging = false;
+    if (sel.length >= 3) submit();
+  });
+
+  function submit() {
+    const word = sel.map(i => letters[i]).join("");
+    const cur = $("current");
+    sel = [];
+    const target = level.words.find(p => p.word === word);
+    if (target && !found.has(word)) {
+      found.add(word); drawGrid(); paintSel(); status(`${word.toUpperCase()} ✓`);
+      if (found.size === level.words.length) finish(true);
+      return;
+    }
+    if (!target && level.bonus_words.includes(word) && !bonus.has(word)) {
+      bonus.add(word); paintSel(); status(`Bonus word: ${word.toUpperCase()}`); return;
+    }
+    paintSel(); cur.classList.add("shake");
+    status(found.has(word) || bonus.has(word) ? "Already found" : word.length < 3 ? "" : "Not a word here");
+  }
+  function status(t) { $("status").textContent = t; }
+
+  // ---------- level flow ----------
+  function startLevel() {
+    level = pack.levels[idx];
+    found = new Set(); revealed = new Set(); bonus = new Set(); hints = 0; sel = [];
+    letters = [...level.letters];
+    $("lvl").textContent = `Level ${idx + 1}/${pack.levels.length}`;
+    $("theme").textContent = (level.theme || "") + (level.trend ? "  ·  trending" : "");
+    $("progress").textContent = `${store.player || ""}`;
+    status("");
+    drawGrid(); drawWheel();
+    t0 = performance.now();
+    clearInterval(timer);
+    timer = setInterval(() => {
+      const s = Math.floor((performance.now() - t0) / 1000);
+      $("clock").textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+    }, 500);
+  }
+  $("shuffle").onclick = () => { for (let i = letters.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [letters[i], letters[j]] = [letters[j], letters[i]]; } sel = []; drawWheel(); };
+  $("hint").onclick = () => {
+    const open = new Set();
+    level.words.filter(p => found.has(p.word)).forEach(p => cellsOf(p).forEach(([r, c]) => open.add(r + "," + c)));
+    for (const p of level.words) {
+      if (found.has(p.word)) continue;
+      for (const [r, c] of cellsOf(p)) {
+        const k = r + "," + c;
+        if (!open.has(k) && !revealed.has(k)) { revealed.add(k); hints++; drawGrid(); return; }
+      }
+    }
+  };
+  $("skip").onclick = () => { if (confirmSkip()) finish(false); };
+  function confirmSkip() { return $("skip").dataset.armed ? true : ($("skip").dataset.armed = "1", $("skip").textContent = "Sure?", setTimeout(() => { delete $("skip").dataset.armed; $("skip").textContent = "Give up"; }, 2500), false); }
+
+  function finish(completed) {
+    clearInterval(timer);
+    const seconds = Math.round((performance.now() - t0) / 100) / 10;
+    store.results.push({
+      pack: store.pack, level_id: level.id, completed, seconds, hints,
+      words_found: found.size, words_total: level.words.length, bonus_found: bonus.size,
+      score: level.difficulty?.score ?? null, at: new Date().toISOString(),
+    });
+    save();
+    const last = idx >= pack.levels.length - 1;
+    $("doneTitle").textContent = completed ? "Level complete" : "Level skipped";
+    $("doneText").textContent = `${seconds}s · ${hints} hint${hints === 1 ? "" : "s"} · ${bonus.size} bonus` + (last ? " · That was the last level — please export your results." : "");
+    $("next").textContent = last ? "Export results" : "Next level";
+    $("next").onclick = () => { $("done").classList.remove("show"); if (last) exportResults(); else { idx++; startLevel(); } };
+    $("done").classList.add("show");
+  }
+
+  function exportResults() {
+    const data = { player: store.player, pack: store.pack, exported_at: new Date().toISOString(),
+      results: (store.results || []).filter(r => r.pack === store.pack) };
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: "application/json" }));
+    a.download = `playtest-${(store.player || "player").replace(/[^a-z0-9_-]/gi, "_")}.json`;
+    a.click();
+  }
+  $("export").onclick = exportResults;
+
+  document.addEventListener("keydown", (e) => {   // keyboard play for desktop testers
+    if (!level || $("done").classList.contains("show") || $("start").classList.contains("show")) return;
+    if (e.key === "Enter") { if (sel.length) submit(); return; }
+    if (e.key === "Backspace") { sel.pop(); paintSel(); return; }
+    const k = e.key.toLowerCase();
+    const i = letters.findIndex((ch, j) => ch === k && !sel.includes(j));
+    if (i >= 0) { sel.push(i); paintSel(); }
+  });
+
+  loadDefault();
+})();
+</script>
+</body>
+</html>

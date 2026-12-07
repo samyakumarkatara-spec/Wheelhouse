@@ -1,0 +1,1500 @@
+{
+ "name": "pack-v2",
+ "built": "2026-12-07",
+ "levels": [
+  {
+   "id": "32c3ccce",
+   "letters": [
+    "a",
+    "o",
+    "b",
+    "c",
+    "n"
+   ],
+   "words": [
+    {
+     "word": "bacon",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "can",
+     "row": 1,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "ban",
+     "row": 0,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "cab",
+     "row": 0,
+     "col": 2,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Kitchen Staples",
+   "suggested_theme": "Breakfast Bites",
+   "target_band": "easy",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "The wheel's letters only allow a few common words, so 'bacon' and 'can' are the only picks a player would clearly tie to kitchen staples, which meets the half-on-theme minimum. 'Ban' and 'cab' are short, common, easy words that round out the easy grid.",
+   "on_theme": [
+    "bacon",
+    "can"
+   ],
+   "bonus_words": [
+    "banco",
+    "banc",
+    "oban",
+    "con",
+    "bon",
+    "boa",
+    "nab",
+    "bac",
+    "cob",
+    "ona",
+    "noa"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 3.5,
+     "rarity": 1.223,
+     "rarest": 2.05,
+     "decoys": 7,
+     "crossing_ratio": 0.273
+    },
+    "score": 19.0,
+    "band": "easy"
+   },
+   "created_at": "2026-12-07T03:45:35",
+   "attempts": 1,
+   "target": 20.0,
+   "trend_age_days": null
+  },
+  {
+   "id": "0cade8d9",
+   "letters": [
+    "r",
+    "u",
+    "s",
+    "b",
+    "h"
+   ],
+   "words": [
+    {
+     "word": "brush",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "bus",
+     "row": 2,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "rub",
+     "row": 1,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "rush",
+     "row": 0,
+     "col": 4,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Morning Routine",
+   "suggested_theme": "Bathroom Basics",
+   "target_band": "easy",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "All four picks are common, short words, and brush is the aha word that uses every wheel letter. Brush, rush, and rub fit a morning routine, and bus can be read as the commute that follows.",
+   "on_theme": [
+    "brush",
+    "rush",
+    "rub"
+   ],
+   "bonus_words": [
+    "shrub",
+    "bush",
+    "hubs",
+    "rubs",
+    "sub",
+    "hub",
+    "sur",
+    "urs",
+    "bur"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 3.75,
+     "rarity": 1.622,
+     "rarest": 2.03,
+     "decoys": 7,
+     "crossing_ratio": 0.25
+    },
+    "score": 24.0,
+    "band": "easy"
+   },
+   "created_at": "2026-12-07T04:18:09",
+   "attempts": 2,
+   "target": 23.9,
+   "trend_age_days": null
+  },
+  {
+   "id": "e5d5c83e",
+   "letters": [
+    "a",
+    "p",
+    "e",
+    "l",
+    "p"
+   ],
+   "words": [
+    {
+     "word": "apple",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "ale",
+     "row": 0,
+     "col": 4,
+     "dir": "V"
+    },
+    {
+     "word": "pea",
+     "row": 0,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "pal",
+     "row": 0,
+     "col": 0,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Food and Drink",
+   "suggested_theme": "Fruit Basket",
+   "target_band": "easy",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "The wheel offers only one very common food word, so I chose a broad food-and-drink theme that fits apple, ale and pea, with pal as a short common filler. Pea is the weakest fit, and the wheel doesn't support a tighter fruit theme.",
+   "on_theme": [
+    "apple",
+    "ale",
+    "pea"
+   ],
+   "bonus_words": [
+    "pale",
+    "plea",
+    "leap",
+    "pape",
+    "lap",
+    "lea",
+    "pep",
+    "ape",
+    "pap",
+    "alp"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 3.5,
+     "rarity": 2.007,
+     "rarest": 2.46,
+     "decoys": 8,
+     "crossing_ratio": 0.273
+    },
+    "score": 27.6,
+    "band": "easy"
+   },
+   "created_at": "2026-12-07T04:17:20",
+   "attempts": 1,
+   "target": 27.9,
+   "trend_age_days": null
+  },
+  {
+   "id": "c37a2000",
+   "letters": [
+    "o",
+    "s",
+    "t",
+    "l",
+    "o"
+   ],
+   "words": [
+    {
+     "word": "tools",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "lot",
+     "row": 2,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "slot",
+     "row": 1,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "stool",
+     "row": 0,
+     "col": 1,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Workshop",
+   "suggested_theme": "Toolbox",
+   "target_band": "easy",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "Tools, a stool and a screw slot all belong in a workshop, so the theme holds up. \"Lot\" is a common short filler word that completes the grid, and \"stool\" is the one less-common pick, kept for its strong theme fit.",
+   "on_theme": [
+    "tools",
+    "stool",
+    "slot"
+   ],
+   "bonus_words": [
+    "lost",
+    "lots",
+    "solo",
+    "tool",
+    "loot",
+    "soot",
+    "loos",
+    "too",
+    "los",
+    "sol",
+    "loo",
+    "tos",
+    "sot",
+    "tol"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 4.25,
+     "rarity": 1.548,
+     "rarest": 2.48,
+     "decoys": 11,
+     "crossing_ratio": 0.333
+    },
+    "score": 29.5,
+    "band": "easy"
+   },
+   "created_at": "2026-12-07T03:45:49",
+   "attempts": 1,
+   "target": 31.8,
+   "trend_age_days": null
+  },
+  {
+   "id": "1cd4bdfa",
+   "letters": [
+    "n",
+    "v",
+    "e",
+    "o",
+    "l"
+   ],
+   "words": [
+    {
+     "word": "novel",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "one",
+     "row": 1,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "love",
+     "row": 0,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "lone",
+     "row": 0,
+     "col": 0,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Romance Reading",
+   "suggested_theme": "Library Reading",
+   "target_band": "easy",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "Novel and love are the words players would most naturally link to a romance book, and one and lone are short, very common words that are easy to spot in the wheel. Oven was left out because it fits no reading theme.",
+   "on_theme": [
+    "novel",
+    "love"
+   ],
+   "bonus_words": [
+    "oven",
+    "noel",
+    "leno",
+    "vole",
+    "vol",
+    "neo",
+    "lev",
+    "eon"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 5,
+     "grid_words": 4,
+     "mean_len": 4,
+     "rarity": 0.793,
+     "rarest": 2.09,
+     "decoys": 3,
+     "crossing_ratio": 0.364
+    },
+    "score": 16.8,
+    "band": "easy"
+   },
+   "created_at": "2026-12-07T04:17:45",
+   "attempts": 1,
+   "target": 17.7,
+   "trend_age_days": null
+  },
+  {
+   "id": "e98cbbed",
+   "letters": [
+    "r",
+    "e",
+    "l",
+    "e",
+    "a",
+    "c"
+   ],
+   "words": [
+    {
+     "word": "cereal",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "clear",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "race",
+     "row": 0,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "are",
+     "row": 4,
+     "col": 2,
+     "dir": "H"
+    },
+    {
+     "word": "car",
+     "row": 0,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "care",
+     "row": 4,
+     "col": 1,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Morning Routine",
+   "suggested_theme": "Breakfast Table",
+   "target_band": "medium",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "Cereal anchors the breakfast part of the theme, while car and race suggest the rush out the door. The grid mixes common short words with longer ones, and cereal is the aha word that uses every wheel letter.",
+   "on_theme": [
+    "cereal",
+    "car",
+    "race"
+   ],
+   "bonus_words": [
+    "real",
+    "carl",
+    "earl",
+    "acre",
+    "lace",
+    "reel",
+    "alec",
+    "lear",
+    "acer",
+    "cree",
+    "leer",
+    "lee",
+    "era",
+    "ear",
+    "arc",
+    "ace",
+    "cal",
+    "ale",
+    "lea",
+    "lac",
+    "rea",
+    "eel",
+    "ere",
+    "rel",
+    "cee",
+    "ree",
+    "cel",
+    "aer",
+    "lar"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.166666666666667,
+     "rarity": 0.697,
+     "rarest": 2.26,
+     "decoys": 19,
+     "crossing_ratio": 0.333
+    },
+    "score": 39.7,
+    "band": "medium"
+   },
+   "created_at": "2026-12-07T03:47:43",
+   "attempts": 1,
+   "target": 39.6,
+   "trend_age_days": null
+  },
+  {
+   "id": "375431ba",
+   "letters": [
+    "m",
+    "s",
+    "u",
+    "m",
+    "e",
+    "u"
+   ],
+   "words": [
+    {
+     "word": "museum",
+     "row": 1,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "emu",
+     "row": 1,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "muse",
+     "row": 3,
+     "col": 2,
+     "dir": "H"
+    },
+    {
+     "word": "sum",
+     "row": 0,
+     "col": 1,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Museum Day",
+   "suggested_theme": "Day at the Museum",
+   "target_band": "medium",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "Swapping the easy mum and use for the less common muse and emu, and dropping mums to avoid a near-duplicate of mum, pushes difficulty up. Only museum and muse clearly fit the theme, which meets the half-on-theme rule for four words, but the set is short of the 5-7 word target and has no second 5+ letter word, since the wheel offers none.",
+   "on_theme": [
+    "museum",
+    "muse"
+   ],
+   "bonus_words": [
+    "mums",
+    "mems",
+    "use",
+    "mum",
+    "ems",
+    "mus",
+    "mes",
+    "mem"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 4,
+     "mean_len": 4,
+     "rarity": 2.078,
+     "rarest": 2.95,
+     "decoys": 6,
+     "crossing_ratio": 0.231
+    },
+    "score": 43.7,
+    "band": "medium"
+   },
+   "created_at": "2026-12-07T04:18:53",
+   "attempts": 2,
+   "target": 43.6,
+   "trend_age_days": null
+  },
+  {
+   "id": "8388353e",
+   "letters": [
+    "s",
+    "s",
+    "u",
+    "e",
+    "t",
+    "n"
+   ],
+   "words": [
+    {
+     "word": "sunset",
+     "row": 4,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "tunes",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "sent",
+     "row": 1,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "nets",
+     "row": 0,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "use",
+     "row": 3,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "sun",
+     "row": 2,
+     "col": 1,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Beach Day",
+   "suggested_theme": "Beach Day",
+   "target_band": "medium",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "The aha word sunset uses every wheel letter and anchors the beach-evening theme, with sun and nets (volleyball or fishing) fitting the seaside setting. The mix of common three- and four-letter words and two 5-letter words gives a medium challenge.",
+   "on_theme": [
+    "sunset",
+    "sun",
+    "nets"
+   ],
+   "bonus_words": [
+    "nests",
+    "stuns",
+    "uses",
+    "sets",
+    "nuts",
+    "tune",
+    "nest",
+    "tens",
+    "ness",
+    "suns",
+    "stun",
+    "sens",
+    "sues",
+    "tues",
+    "utes",
+    "set",
+    "ten",
+    "net",
+    "nut",
+    "sen",
+    "uss",
+    "nes",
+    "ses",
+    "sts",
+    "tue",
+    "ust",
+    "tes",
+    "tun",
+    "ess",
+    "nus",
+    "uns",
+    "uts",
+    "ens"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.166666666666667,
+     "rarity": 1.398,
+     "rarest": 2.19,
+     "decoys": 21,
+     "crossing_ratio": 0.25
+    },
+    "score": 46.4,
+    "band": "medium"
+   },
+   "created_at": "2026-12-07T03:46:50",
+   "attempts": 1,
+   "target": 47.5,
+   "trend_age_days": null
+  },
+  {
+   "id": "7c3a2a0c",
+   "letters": [
+    "e",
+    "t",
+    "c",
+    "k",
+    "a",
+    "r"
+   ],
+   "words": [
+    {
+     "word": "racket",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "track",
+     "row": 1,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "cart",
+     "row": 4,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "care",
+     "row": 2,
+     "col": 2,
+     "dir": "V"
+    },
+    {
+     "word": "take",
+     "row": 2,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "ace",
+     "row": 0,
+     "col": 4,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Sports Club",
+   "suggested_theme": "Tennis Club",
+   "target_band": "medium",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "Racket and ace are tennis terms and track is a sports club staple, while cart, care and take are everyday words that round out the grid. The aha word racket uses every wheel letter.",
+   "on_theme": [
+    "racket",
+    "track",
+    "ace"
+   ],
+   "bonus_words": [
+    "trace",
+    "react",
+    "cater",
+    "crate",
+    "taker",
+    "carte",
+    "creak",
+    "rate",
+    "race",
+    "cake",
+    "tear",
+    "trek",
+    "acre",
+    "rack",
+    "rake",
+    "tack",
+    "acer",
+    "cate",
+    "teak",
+    "tera",
+    "are",
+    "car",
+    "act",
+    "art",
+    "eat",
+    "cat",
+    "tea",
+    "era",
+    "ear",
+    "ate",
+    "arc",
+    "rat",
+    "ark",
+    "kat",
+    "tar",
+    "tae",
+    "eta",
+    "rea",
+    "ter",
+    "ret",
+    "tra",
+    "tec",
+    "ker",
+    "aer",
+    "ake",
+    "ket",
+    "kea"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.333333333333333,
+     "rarity": 1.347,
+     "rarest": 2.67,
+     "decoys": 34,
+     "crossing_ratio": 0.3
+    },
+    "score": 52.0,
+    "band": "medium"
+   },
+   "created_at": "2026-12-07T03:47:29",
+   "attempts": 1,
+   "target": 51.4,
+   "trend_age_days": null
+  },
+  {
+   "id": "6d2a6687",
+   "letters": [
+    "e",
+    "r",
+    "e",
+    "p",
+    "p",
+    "p"
+   ],
+   "words": [
+    {
+     "word": "pepper",
+     "row": 0,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "per",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "peep",
+     "row": 0,
+     "col": 1,
+     "dir": "V"
+    },
+    {
+     "word": "peer",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Take a Peek",
+   "suggested_theme": "Kitchen Spice Rack",
+   "target_band": "medium",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "The wheel's letters only support a few words, so this grid stays small. Peer and peep fit the 'take a peek' theme, and pepper is the aha word, though it fits the theme less directly than the spice-rack idea I could not support with this letter set.",
+   "on_theme": [
+    "peer",
+    "peep"
+   ],
+   "bonus_words": [
+    "prep",
+    "rep",
+    "pep",
+    "ere",
+    "ree"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 4,
+     "mean_len": 4.25,
+     "rarity": 1.72,
+     "rarest": 2.61,
+     "decoys": 2,
+     "crossing_ratio": 0.308
+    },
+    "score": 38.7,
+    "band": "medium"
+   },
+   "created_at": "2026-12-07T04:25:29",
+   "attempts": 3,
+   "target": 37.4,
+   "trend_age_days": null
+  },
+  {
+   "id": "d09a63f2",
+   "letters": [
+    "l",
+    "c",
+    "a",
+    "e",
+    "n",
+    "d"
+   ],
+   "words": [
+    {
+     "word": "candle",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "laden",
+     "row": 1,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "ale",
+     "row": 1,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "lend",
+     "row": 5,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "lead",
+     "row": 1,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "dance",
+     "row": 0,
+     "col": 0,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Party Night",
+   "suggested_theme": "Birthday Celebration",
+   "target_band": "medium",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "Candle, dance, and ale are classic party-night words, and 'laden' suggests a table full of party food. 'Lend' and 'lead' add common everyday variety, and 'candle' is the aha word that uses all six wheel letters.",
+   "on_theme": [
+    "candle",
+    "dance",
+    "ale",
+    "laden"
+   ],
+   "bonus_words": [
+    "clean",
+    "lance",
+    "laced",
+    "decal",
+    "deal",
+    "land",
+    "lane",
+    "dean",
+    "lean",
+    "dale",
+    "clan",
+    "lace",
+    "cane",
+    "acne",
+    "alec",
+    "neal",
+    "clad",
+    "cade",
+    "aced",
+    "and",
+    "can",
+    "end",
+    "led",
+    "dan",
+    "ace",
+    "cal",
+    "den",
+    "lad",
+    "ned",
+    "lan",
+    "lea",
+    "cad",
+    "lac",
+    "dae",
+    "dal",
+    "ade",
+    "nea",
+    "nae",
+    "cel",
+    "aed"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.5,
+     "rarity": 1.775,
+     "rarest": 2.32,
+     "decoys": 30,
+     "crossing_ratio": 0.286
+    },
+    "score": 54.9,
+    "band": "medium"
+   },
+   "created_at": "2026-12-07T03:46:38",
+   "attempts": 1,
+   "target": 59.3,
+   "trend_age_days": null
+  },
+  {
+   "id": "84751c9d",
+   "letters": [
+    "r",
+    "b",
+    "l",
+    "n",
+    "d",
+    "e",
+    "e"
+   ],
+   "words": [
+    {
+     "word": "blender",
+     "row": 2,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "lend",
+     "row": 1,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "blend",
+     "row": 0,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "bled",
+     "row": 1,
+     "col": 1,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Blending",
+   "suggested_theme": "Kitchen Helpers",
+   "target_band": "hard",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "Blender and blend fit a kitchen mixing theme, and the two other words are less obvious. This is a short grid, so it falls below the 7-9 words suggested for a hard level.",
+   "on_theme": [
+    "blender",
+    "blend"
+   ],
+   "bonus_words": [
+    "lender",
+    "bender",
+    "breed",
+    "rebel",
+    "elder",
+    "bleed",
+    "ender",
+    "berne",
+    "been",
+    "need",
+    "beer",
+    "bend",
+    "deer",
+    "reed",
+    "bred",
+    "reel",
+    "bree",
+    "bene",
+    "leed",
+    "leer",
+    "dern",
+    "dele",
+    "end",
+    "red",
+    "led",
+    "bed",
+    "lee",
+    "ben",
+    "der",
+    "bee",
+    "den",
+    "dee",
+    "ned",
+    "bel",
+    "deb",
+    "eel",
+    "nee",
+    "ere",
+    "rel",
+    "ber",
+    "reb",
+    "ree",
+    "neb",
+    "ner"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 7,
+     "grid_words": 4,
+     "mean_len": 5,
+     "rarity": 2.373,
+     "rarest": 2.79,
+     "decoys": 29,
+     "crossing_ratio": 0.357
+    },
+    "score": 68.4,
+    "band": "hard"
+   },
+   "created_at": "2026-12-07T04:16:40",
+   "attempts": 1,
+   "target": 63.2,
+   "trend_age_days": null
+  },
+  {
+   "id": "bdf4cba4",
+   "letters": [
+    "r",
+    "m",
+    "u",
+    "t",
+    "e",
+    "t",
+    "p"
+   ],
+   "words": [
+    {
+     "word": "trumpet",
+     "row": 3,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "mute",
+     "row": 0,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "tempt",
+     "row": 0,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "term",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "pure",
+     "row": 1,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "true",
+     "row": 3,
+     "col": 6,
+     "dir": "V"
+    },
+    {
+     "word": "putt",
+     "row": 1,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "utter",
+     "row": 6,
+     "col": 3,
+     "dir": "H"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Tuning Up",
+   "suggested_theme": "Marching Band",
+   "target_band": "hard",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "Trumpet is the aha word, and true, pure and mute relate to playing in tune and a trumpet's tone, so the theme fits the band setting. The other words add longer, less common vocabulary for a hard level.",
+   "on_theme": [
+    "trumpet",
+    "true",
+    "pure",
+    "mute"
+   ],
+   "bonus_words": [
+    "putter",
+    "mutter",
+    "trump",
+    "erupt",
+    "temp",
+    "perm",
+    "mutt",
+    "pert",
+    "put",
+    "per",
+    "met",
+    "pet",
+    "rep",
+    "rue",
+    "mer",
+    "ter",
+    "tue",
+    "ret",
+    "rut",
+    "tum",
+    "emu",
+    "ump",
+    "tut",
+    "pur",
+    "ure",
+    "tur"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 7,
+     "grid_words": 8,
+     "mean_len": 4.625,
+     "rarity": 1.909,
+     "rarest": 2.85,
+     "decoys": 13,
+     "crossing_ratio": 0.321
+    },
+    "score": 69.5,
+    "band": "hard"
+   },
+   "created_at": "2026-12-07T04:24:54",
+   "attempts": 1,
+   "target": 67.1,
+   "trend_age_days": null
+  },
+  {
+   "id": "29160486",
+   "letters": [
+    "n",
+    "e",
+    "n",
+    "a",
+    "t",
+    "r",
+    "l"
+   ],
+   "words": [
+    {
+     "word": "lantern",
+     "row": 5,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "alter",
+     "row": 4,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "tale",
+     "row": 5,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "later",
+     "row": 7,
+     "col": 3,
+     "dir": "H"
+    },
+    {
+     "word": "learn",
+     "row": 1,
+     "col": 6,
+     "dir": "V"
+    },
+    {
+     "word": "rental",
+     "row": 1,
+     "col": 1,
+     "dir": "H"
+    },
+    {
+     "word": "lean",
+     "row": 3,
+     "col": 4,
+     "dir": "H"
+    },
+    {
+     "word": "ant",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Camping Trip",
+   "suggested_theme": "Camping Trip",
+   "target_band": "hard",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "Lantern is the aha word that uses every wheel letter, and rental, tale (campfire stories) and ant (camp pests) connect to a camping trip. The remaining words are less common and longer, which suits a hard level, though the theme link is looser for later, learn, alter and lean.",
+   "on_theme": [
+    "lantern",
+    "rental",
+    "tale",
+    "ant"
+   ],
+   "bonus_words": [
+    "learnt",
+    "tanner",
+    "antler",
+    "alert",
+    "arent",
+    "renal",
+    "real",
+    "late",
+    "near",
+    "rate",
+    "rent",
+    "lane",
+    "earn",
+    "tear",
+    "earl",
+    "neat",
+    "lent",
+    "rant",
+    "neal",
+    "ante",
+    "teal",
+    "lear",
+    "tera",
+    "tern",
+    "etna",
+    "tarn",
+    "are",
+    "let",
+    "art",
+    "eat",
+    "ten",
+    "ran",
+    "net",
+    "tea",
+    "era",
+    "ear",
+    "ann",
+    "ate",
+    "rat",
+    "tan",
+    "alt",
+    "nat",
+    "ale",
+    "lan",
+    "tar",
+    "lea",
+    "tae",
+    "nan",
+    "eta",
+    "rea",
+    "tal",
+    "ter",
+    "ret",
+    "lat",
+    "tra",
+    "rel",
+    "nea",
+    "nae",
+    "nar",
+    "aer",
+    "lar",
+    "ner",
+    "arn"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 7,
+     "grid_words": 8,
+     "mean_len": 4.875,
+     "rarity": 1.661,
+     "rarest": 2.39,
+     "decoys": 43,
+     "crossing_ratio": 0.219
+    },
+    "score": 73.5,
+    "band": "hard"
+   },
+   "created_at": "2026-12-07T04:16:01",
+   "attempts": 1,
+   "target": 71.1,
+   "trend_age_days": null
+  },
+  {
+   "id": "2914e573",
+   "letters": [
+    "m",
+    "r",
+    "k",
+    "e",
+    "a",
+    "r"
+   ],
+   "words": [
+    {
+     "word": "marker",
+     "row": 5,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "remark",
+     "row": 0,
+     "col": 3,
+     "dir": "V"
+    },
+    {
+     "word": "rare",
+     "row": 1,
+     "col": 0,
+     "dir": "H"
+    },
+    {
+     "word": "arm",
+     "row": 3,
+     "col": 0,
+     "dir": "V"
+    },
+    {
+     "word": "maker",
+     "row": 1,
+     "col": 5,
+     "dir": "V"
+    },
+    {
+     "word": "ear",
+     "row": 0,
+     "col": 1,
+     "dir": "V"
+    }
+   ],
+   "unplaced": [],
+   "theme": "Office Life",
+   "suggested_theme": "Office Supplies",
+   "target_band": "medium",
+   "source": "agent",
+   "model": "anthropic:claude-haiku-5-5",
+   "why": "Marker, remark, and maker are the words most tied to an office setting (whiteboard markers, a comment made in a meeting, and the coffee maker), and the other picks keep the grid mixed in length and commonness. The theme is a loose fit, so the on-theme words may need a clearer connection for players.",
+   "on_theme": [
+    "marker",
+    "remark",
+    "maker"
+   ],
+   "bonus_words": [
+    "make",
+    "rear",
+    "mare",
+    "rake",
+    "amer",
+    "are",
+    "era",
+    "mar",
+    "ram",
+    "ark",
+    "mae",
+    "err",
+    "rea",
+    "mer",
+    "ame",
+    "ker",
+    "aer",
+    "ake",
+    "kea"
+   ],
+   "difficulty": {
+    "features": {
+     "wheel_size": 6,
+     "grid_words": 6,
+     "mean_len": 4.5,
+     "rarity": 1.718,
+     "rarest": 2.34,
+     "decoys": 12,
+     "crossing_ratio": 0.227
+    },
+    "score": 49.2,
+    "band": "medium"
+   },
+   "created_at": "2026-12-07T04:19:34",
+   "attempts": 1,
+   "target": 57.0,
+   "trend_age_days": null
+  }
+ ],
+ "curve_mae": 2.0,
+ "topical_levels": "0/15",
+ "mean_trend_age_days": null,
+ "oldest_trend_days": null
+}
